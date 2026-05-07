@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Build output
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# Caches
+.cache/
+.npm/
+.eslintcache
+.parcel-cache/
+.next/
+.nuxt/
+.turbo/
+.vite/
+
+# Coverage and tests
+coverage/
+*.lcov
+.nyc_output/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Runtime
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Optional package manager files
+.yarn/cache
+.yarn/install-state.gz
+.pnp.*
